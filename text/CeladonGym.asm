@@ -71,12 +71,9 @@ _CeladonGymReceivedTM21Text::
 _TM21ExplanationText::
 	text_start
 
-	para "TM21 contains"
-	line "MEGA DRAIN."
-
-	para "Half the damage"
-	line "it inflicts is"
-	cont "drained to heal"
+	para "LEAF STONE"
+	line "can be used."
+	cont "to evolve"
 	cont "your #MON!"
 	done
 
